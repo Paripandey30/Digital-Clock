@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+}
+
+.clock-container {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.clock {
+  color: #00ffcc;
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  /* text-shadow: 0 0 15px #00ffcc, 0 0 30px #00ffcc; */
+}
+
+#ampm {
+  font-size: 1.2rem;
+  color: #ffffffcc;
+  margin-left: 8px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .clock {
+    font-size: 2.5rem;
+  }
+  .clock-container {
+    padding: 25px 40px;
+  }
+}
